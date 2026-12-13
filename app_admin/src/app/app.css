@@ -1,0 +1,21 @@
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.container {
+  max-width: 1200px;
+  padding-top: 25px;
+  padding-bottom: 40px;
+}
+
+h1 {
+  color: #263746;
+  font-weight: 700;
+}
+
+.text-muted {
+  font-size: 1rem;
+}

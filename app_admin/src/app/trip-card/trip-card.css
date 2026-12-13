@@ -1,0 +1,17 @@
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+.card-title {
+  color: #263746;
+  font-weight: 700;
+}
+
+.card-text {
+  color: #555;
+}
+
+button {
+  min-width: 70px;
+}
